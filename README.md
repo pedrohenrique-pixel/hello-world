@@ -1,2 +1,2 @@
-# hello-world
+Me chamo Pedro Henrique, tenho 21 anos. Atualmente eu trabalho na empre: Sociedade Fogás apenas na parte da manha porque sou jovem aprendiz. Estudo Publicidade e propaganda pelo prouni bolsa 100% na UNIC Beira rio, noturno. Moro em Cuiabá-MT há mais ou menos 8 anos. Já comecei 2 faculdades e não me adptei a primeira foi Ciências de dados e a outra foi Pedagogia. Sou Cristão e frequento a IEAD - Igreja Assembleia de Deus Belém.# hello-world
 Este repositório é para praticar o fluxo do GitHub.
